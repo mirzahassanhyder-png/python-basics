@@ -1,2 +1,12 @@
-# python-basics
-My 180-day journey learning Python for Data Science, AI, and Machine Learning with daily practice and projects.
+ Python Basics 🐍
+
+This repository documents my 180-day learning journey in Python for Data Science, AI, and Machine Learning.
+
+What I am learning
+- Python fundamentals
+- Logic building
+- Data structures
+- Preparation for ML and AI
+
+Progress
+- Day 1: Python setup and first program
